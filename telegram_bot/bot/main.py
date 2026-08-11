@@ -22,6 +22,8 @@ from bot.reminders import reminder_loop
 from db.session import init_db
 from service.search import close_client as close_search_client
 
+import utils.transport
+import utils.session
 bot = Bot(token=TELEGRAM_BOT_TOKEN)
 dp = Dispatcher()
 

@@ -11,6 +11,8 @@ from secretary_ai.ui.dashboard import router as dashboard_router
 from secretary_ai.ui.voice_app import router as voice_app_router
 from secretary_ai import APP_VERSION
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 # Configure root logger with structured format
